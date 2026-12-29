@@ -30,8 +30,6 @@ COLOR_MAPS = {
 }
 
 
-# ---------- Look and feel ----------
-
 st.markdown(
     """
     <style>
@@ -85,8 +83,6 @@ def show_card(column, title, value, alert=False):
 def clean_name(class_name):
     return class_name.replace("___", " - ").replace("_", " ")
 
-
-# ---------- Model ----------
 
 @st.cache_resource
 def load_resources():
@@ -171,8 +167,6 @@ def analyse(image):
         "heatmap_error": heatmap_error,
     }
 
-
-# ---------- Page ----------
 
 st.markdown(
     '<div class="banner"><h1>🌿 Plant Disease Detection</h1>'
