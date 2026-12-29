@@ -4,4 +4,3 @@ __pycache__/
 .env
 kaggle.json
 *.pyc
-venv/
